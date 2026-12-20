@@ -8,6 +8,7 @@ FIX_MODULES = (
     'ordered_types',
     'pie_menu_filters',
     'phantom_mood',
+    'sleeping_eyes',
     'autonomous_sim_pickers',
     'content_scoring',
     'picked_sim_lookup',

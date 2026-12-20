@@ -21,7 +21,7 @@ class PackageTests(unittest.TestCase):
         from ui import ui_dialog_notification
         from zone import Zone
 
-        self.assertEqual(len(guard.fixes), 14)
+        self.assertEqual(len(guard.fixes), 15)
         self.assertEqual({fix.state for fix in guard.fixes}, {guard.GAME_CHANGED})
         self.assertIn('looseends.status', commands.registered)
         self.assertIn('looseends.profile', commands.registered)
@@ -48,7 +48,7 @@ class PackageTests(unittest.TestCase):
         self.assertEqual(len(ui_dialog_notification.shown), 1, 'shown only once per session')
 
         commands.registered['looseends.status']()
-        self.assertEqual(len(commands.CheatOutput.lines), 24)
+        self.assertEqual(len(commands.CheatOutput.lines), 26)
 
 
 if __name__ == '__main__':

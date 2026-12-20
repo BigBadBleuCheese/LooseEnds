@@ -9,7 +9,7 @@ import time
 import sims4.commands
 
 from codebleu_loose_ends import guard
-from codebleu_loose_ends.fixes import all_participants, autonomous_sim_pickers, content_scoring, dynasty_rules, leave_lot, picked_sim_lookup, pie_menu_filters, social_picker_cooldown, tag_checks, travel_event_subscriptions
+from codebleu_loose_ends.fixes import all_participants, autonomous_sim_pickers, content_scoring, dynasty_rules, leave_lot, picked_sim_lookup, pie_menu_filters, sleeping_eyes, social_picker_cooldown, tag_checks, travel_event_subscriptions
 
 
 @sims4.commands.Command('looseends.status', command_type=sims4.commands.CommandType.Live)
@@ -23,6 +23,7 @@ def loose_ends_status(_connection=None):
     output('Loose Ends: all participant lookups {}'.format(all_participants.stats))
     output('Loose Ends: dynasty rule checks {}'.format(dynasty_rules.stats))
     output('Loose Ends: tag checks {}'.format(tag_checks.stats))
+    output('Loose Ends: sleeping eyes {}'.format(sleeping_eyes.stats))
     output('Loose Ends: leave lot {}'.format(leave_lot.stats))
     output('Loose Ends: autonomous Sim picker candidates {}'.format(autonomous_sim_pickers.stats))
     output('Loose Ends: social picker cooldown {}'.format(social_picker_cooldown.stats))

@@ -35,6 +35,7 @@ This mod's theme song is called "Twelve Years of Patches":
 | Faster object tag checks for autonomy and interaction filters | Sims decide what to do faster, especially on busy lots and with mods that add interactions through traits. Checking whether an object has any tag from a list rebuilt the object's whole tag list once for every tag in that list; now it's one comparison. |
 | Answer "every participant" lookups without checking every participant type | Busy lots (high schools especially) lag less. Every time the game tests an interaction for a Sim, it looks up all of the interaction's participants by checking more than 150 kinds of participant one at a time; now only the dozen that can apply are checked. |
 | Phantom "too Tense/Uncomfortable" mood fix | Sims are no longer refused interactions as "far too Tense" or "far too Uncomfortable" while their mood is positive. |
+| Sleeping Sims keep their eyes closed | Sims who are cuddling in their sleep or sleeping on the ground no longer lie there with their eyes open. The game was playing their mood's expression over the closed eyes of the sleep animation. |
 | Autonomous Sim pickers skip Sims their follow-up can't run on | Pets stop trying to wake up Sims who aren't asleep, over and over. Sims stop repeatedly starting chats with Sims they can't actually talk to. |
 | Autonomous chats that find nothing to say stop retrying the same Sim | Part of the chat fix above. |
 | Visitors stuck trying to leave the lot are sent home | NPCs told to leave who can't start leaving (for example, while wearing a towel) no longer stand on your lot for hours. After several failed tries, they're sent home the way the game already does elsewhere. |
@@ -73,7 +74,7 @@ Open the console with Ctrl+Shift+C. None of these need `testingcheats`.
 | `looseends.profile_next_picker` | Profiles the next picker window you open (for example, the recipe picker). |
 | `looseends.time_next_picker` | Times the next picker window from your click to the window being sent. |
 
-Fix names for `disable`/`enable`: `ordered_types`, `pie_menu_filters`, `phantom_mood`, `autonomous_sim_pickers`, `content_scoring`, `picked_sim_lookup`, `all_participants`, `dynasty_rules`, `tag_checks`, `social_picker_cooldown`, `leave_lot`, `travel_event_subscriptions`, `small_business_employee_events`, `chef_events`.
+Fix names for `disable`/`enable`: `ordered_types`, `pie_menu_filters`, `phantom_mood`, `sleeping_eyes`, `autonomous_sim_pickers`, `content_scoring`, `picked_sim_lookup`, `all_participants`, `dynasty_rules`, `tag_checks`, `social_picker_cooldown`, `leave_lot`, `travel_event_subscriptions`, `small_business_employee_events`, `chef_events`.
 
 ## For modders
 
